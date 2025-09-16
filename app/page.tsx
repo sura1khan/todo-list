@@ -61,7 +61,7 @@ const App = () => {
                     fontSize: '2.5rem',
                     fontWeight: 'bold',
                     marginBottom: '20px',
-                    color: 'green',
+                    color: 'pink',
                 }}
             >
                 TODO LIST
@@ -74,7 +74,7 @@ const App = () => {
                     marginBottom: '20px',
                 }}
             >
-                plan your day 
+                Plan Your Day 
             </div>
             <div
                 style={{ display: 'flex', alignItems: 'center', marginBottom: '20px' }}
@@ -96,7 +96,7 @@ const App = () => {
                     style={{
                         fontSize: '1.2rem',
                         padding: '10px 20px',
-                        backgroundColor: '#4caf50',
+                        backgroundColor: 'pink',
                         color: 'white',
                         border: 'none',
                         borderRadius: '8px',
